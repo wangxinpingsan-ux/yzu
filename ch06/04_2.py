@@ -1,4 +1,4 @@
-fin=open("C:\\Users\\wangx\\Downloads\\ch_06_files_and_exceptions\\ch_06_Files_and_Exceptions\\Dengue_Daily_last12m_EN.csv","r", newline="",encoding="windows-1252")
+fin=open("D:\\Users\\lucas\\Downloads\\ch_06_files_and_exceptions\\ch_06_Files_and_Exceptions\\Dengue_Daily_last12m_EN.csv","r", newline="",encoding="windows-1252")
 count=0
 for line in fin:
     line=line.strip()

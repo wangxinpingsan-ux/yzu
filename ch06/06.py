@@ -1,4 +1,4 @@
-fin=open("C:\\Users\\wangx\\Downloads\\ch_06_files_and_exceptions\\ch_06_Files_and_Exceptions\\10co2008CO_err.txt","r")
+fin=open("D:\\Users\\lucas\\Downloads\\ch_06_files_and_exceptions\\ch_06_Files_and_Exceptions\\10co2008CO_err.txt","r")
 next(fin)
 a=[]
 b=[]

@@ -1,5 +1,5 @@
 import csv
-with open ("C:\\Users\\wangx\\Downloads\\ch_06_files_and_exceptions\\ch_06_Files_and_Exceptions\\Dengue_Daily_last12m_EN.csv",encoding="windows-1252", newline="") as f:
+with open ("D:\\Users\\lucas\\Downloads\\ch_06_files_and_exceptions\\ch_06_Files_and_Exceptions\\Dengue_Daily_last12m_EN.csv",encoding="windows-1252", newline="") as f:
     readcsv=csv.reader(f)
     count=0
     for i in readcsv:
