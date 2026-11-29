@@ -8,11 +8,11 @@ def matrix_add(a, b):
     return x
 for i in range(3):
     n=input("enter row1,2,3: ")
-    n=n.split(",")
+    n=n.split()
     a.append(n)
 for i in range(3):
     n=input("enter row1,2,3: ")
-    n=n.split(",")
+    n=n.split()
     b.append(n)
 for i in matrix_add(a, b):
     print(' '.join(map(str,(i))))
