@@ -1,6 +1,6 @@
-name: Emily
-score: 30
-name: Mike
-score: 20
-name: Jonathan
-score: 23
+Name: Emily
+Score:30
+Name: Mike
+Score:20
+Name: Jonathan
+Score:23
